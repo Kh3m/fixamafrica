@@ -1,0 +1,10 @@
+project_id = "uqvbzzuoxnohuhkasrdk"
+
+[functions.flutterwave-init]
+verify_jwt = false
+
+[functions.flutterwave-webhook]
+verify_jwt = false
+
+[functions.backfill-emails]
+verify_jwt = false
